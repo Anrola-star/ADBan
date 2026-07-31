@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ADBan</string>
+    <string name="accessibility_service_description">ADBan 广告跳过服务。在前台应用启动后的前几秒自动检测并点击「跳过」按钮，平时静默以降低占用。仅在你启用时生效。</string>
+</resources>
