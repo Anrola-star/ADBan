@@ -99,8 +99,8 @@ class AdBanAccessibilityService : AccessibilityService() {
         if (!masterEnabled) return
 
         val packageName = event.packageName?.toString() ?: return
-        // 忽略本应用自身的窗口
-        if (packageName == packageName) return
+        // 忽略本应用自身的窗口（注意：这里是包名与自身包名比较，不能写成 packageName == packageName）
+        if (packageName == this.packageName) return
 
         val now = System.currentTimeMillis()
         when (event.eventType) {
